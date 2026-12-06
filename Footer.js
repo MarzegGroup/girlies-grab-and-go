@@ -1,0 +1,3 @@
+export default function Footer() {
+  return <footer className="siteFooter"><div className="container footerGrid"><div><a className="brand" href="#top"><span className="brandMark">G</span><span>Girlies Grab &amp; Go</span></a><p>Beauty. Convenience. Self-care culture.</p></div><div><h3>Explore</h3><a href="#about">About</a><a href="#products">Products</a><a href="#partners">Partner with us</a></div><div><h3>Business</h3><p>A Marzég Group product line.</p><p>United Kingdom</p></div></div><div className="container footerBottom"><p>© {new Date().getFullYear()} Girlies Grab &amp; Go. All rights reserved.</p><p>Premium but accessible.</p></div></footer>;
+}
